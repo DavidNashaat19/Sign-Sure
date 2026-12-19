@@ -1,0 +1,3 @@
+Windows: double-click run_app.bat (the first run installs the packages; needs internet once). The browser opens by itself.
+Top of the page: choose a model, read its card, then use the genuine / forged example buttons.
+No files to upload. Do not move files out of this folder.

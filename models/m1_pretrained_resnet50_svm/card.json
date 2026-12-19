@@ -1,0 +1,16 @@
+{
+  "id": "m1_pretrained_resnet50_svm",
+  "trained_on_writers": 50,
+  "unseen_writers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "kind": "pair_svm",
+  "feat": "resnet50",
+  "clf": "svm",
+  "family": "pretrained",
+  "member": 1
+}

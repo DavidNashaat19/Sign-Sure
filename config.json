@@ -1,0 +1,31 @@
+{
+  "backbone": "resnet18",
+  "C": 5.0,
+  "threshold": 0.03670435235659508,
+  "n_ref": 12,
+  "img_h": 128,
+  "img_w": 256,
+  "n_train_writers": 45,
+  "n_bank_writers": 50,
+  "n_test_writers": 5,
+  "test_writers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "val_EER": 0.11666666666666668,
+  "test_EER": 0.11666666666666668,
+  "test_FAR_at_thr": 0.375,
+  "test_FRR_at_thr": 0.05,
+  "epochs": 8,
+  "seed": 42,
+  "synthetic": false,
+  "latency": {
+    "device": "cpu",
+    "verify_ms_mean": 58.96325375998458,
+    "verify_ms_p95": 73.14369560012892,
+    "enrol_s_mean": 0.5176695723332614
+  }
+}
