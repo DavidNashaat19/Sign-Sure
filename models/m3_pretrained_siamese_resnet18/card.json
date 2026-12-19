@@ -1,0 +1,17 @@
+{
+  "id": "m3_pretrained_siamese_resnet18",
+  "trained_on_writers": 50,
+  "unseen_writers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "kind": "embed_sim",
+  "arch": "siamese_resnet18",
+  "prep": "imagenet",
+  "sim": "neg_dist",
+  "family": "pretrained",
+  "member": 3
+}
