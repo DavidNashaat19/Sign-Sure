@@ -1,0 +1,16 @@
+{
+  "id": "m1_scratch_svm",
+  "trained_on_writers": 50,
+  "unseen_writers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "kind": "pair_svm",
+  "feat": "hoglbp",
+  "clf": "svm",
+  "family": "scratch",
+  "member": 1
+}
