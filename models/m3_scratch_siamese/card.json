@@ -1,0 +1,17 @@
+{
+  "id": "m3_scratch_siamese",
+  "trained_on_writers": 50,
+  "unseen_writers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "kind": "embed_sim",
+  "arch": "siamese_cnn",
+  "prep": "id",
+  "sim": "neg_dist",
+  "family": "scratch",
+  "member": 3
+}
