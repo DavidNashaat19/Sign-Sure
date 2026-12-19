@@ -1,0 +1,16 @@
+{
+  "id": "m5_pretrained_vit_frozen_ocsvm",
+  "trained_on_writers": 50,
+  "unseen_writers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "kind": "oneclass_svm",
+  "nu": 0.05,
+  "gamma": 5.0,
+  "family": "pretrained",
+  "member": 5
+}
