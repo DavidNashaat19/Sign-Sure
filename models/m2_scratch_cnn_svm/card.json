@@ -1,0 +1,18 @@
+{
+  "id": "m2_scratch_cnn_svm",
+  "trained_on_writers": 50,
+  "unseen_writers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "kind": "writer_svm",
+  "arch": "cnn5",
+  "prep": "id",
+  "use_forg": false,
+  "C": 1.0,
+  "family": "scratch",
+  "member": 2
+}
